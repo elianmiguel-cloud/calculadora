@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #ffb6b9, #fae3d9);
+  transition: background 0.4s;
+}
+body.dark {
+  background: linear-gradient(120deg, #2c2c2c, #111);
+}
+
+.calculator {
+  background: #1e1e1e;
+  border-radius: 20px;
+  padding: 20px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  position: relative;
+  transition: background 0.3s, color 0.3s;
+}
+.calculator.light {
+  background: #f5f5f5;
+  color: #333;
+}
+.calculator .theme-toggler {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 25px;
+  height: 25px;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+}
+.calculator .theme-toggler:hover {
+  transform: scale(1.1);
+}
+.calculator .display-screen {
+  width: 100%;
+  height: 60px;
+  background: transparent;
+  text-align: right;
+  font-size: 2rem;
+  color: white;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+.light .calculator .display-screen {
+  color: #222;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+.calculator .buttons {
+  width: 100%;
+}
+.calculator .buttons table {
+  width: 100%;
+  border-spacing: 10px;
+}
+.calculator .buttons button {
+  width: 65px;
+  height: 65px;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.calculator .buttons button:hover {
+  transform: scale(1.08);
+}
+.calculator .buttons button.btn-number {
+  background: #9ef3b0;
+}
+.calculator .buttons button.btn-operator {
+  background: #f6d469;
+}
+.calculator .buttons button.btn-equal {
+  background: #ff5722;
+  color: white;
+  border-radius: 35px;
+  height: 140px;
+}
+.light .calculator .buttons .btn-number {
+  background: rgb(203.3853211009, 248.6146788991, 212.9633027523);
+}
+.light .calculator .buttons .btn-operator {
+  background: rgb(248.8867924528, 225.7924528302, 153.1132075472);
+}
+.light .calculator .buttons .btn-equal {
+  background: rgb(255, 125.7692307692, 85);
+}/*# sourceMappingURL=style.css.map */
